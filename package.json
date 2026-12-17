@@ -1,0 +1,15 @@
+{
+  "name": "clinicaltrials-us-studies-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fast, zero-proxy ClinicalTrials.gov REST API v2 Studies & Pharma Intelligence Actor (MCP Ready).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "author": "b2bdataforge",
+  "license": "ISC"
+}

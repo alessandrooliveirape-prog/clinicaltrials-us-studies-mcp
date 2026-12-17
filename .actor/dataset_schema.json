@@ -1,0 +1,95 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "nctId": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "sponsor": {
+        "type": "string"
+      },
+      "status": {
+        "type": "string"
+      },
+      "phase": {
+        "type": "string"
+      },
+      "conditions": {
+        "type": "string"
+      },
+      "interventions": {
+        "type": "string"
+      },
+      "enrollment": {
+        "type": "integer"
+      },
+      "studyUrl": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Clinical Trials Overview",
+      "transformation": {
+        "fields": [
+          "nctId",
+          "title",
+          "sponsor",
+          "status",
+          "phase",
+          "conditions",
+          "interventions",
+          "enrollment",
+          "studyUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "nctId": {
+            "label": "NCT ID",
+            "format": "text"
+          },
+          "title": {
+            "label": "Study Title",
+            "format": "text"
+          },
+          "sponsor": {
+            "label": "Lead Sponsor",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "phase": {
+            "label": "Phase",
+            "format": "text"
+          },
+          "conditions": {
+            "label": "Conditions",
+            "format": "text"
+          },
+          "interventions": {
+            "label": "Interventions",
+            "format": "text"
+          },
+          "enrollment": {
+            "label": "Enrollment",
+            "format": "number"
+          },
+          "studyUrl": {
+            "label": "ClinicalTrials Link",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

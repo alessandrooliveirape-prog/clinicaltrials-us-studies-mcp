@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "ClinicalTrials.gov Studies Output",
+  "properties": {
+    "studies": {
+      "type": "string",
+      "title": "Clinical Studies Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runMetrics": {
+      "type": "string",
+      "title": "Run Metrics Summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_METRICS"
+    }
+  }
+}

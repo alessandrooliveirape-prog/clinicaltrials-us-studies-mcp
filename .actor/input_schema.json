@@ -1,0 +1,75 @@
+{
+  "title": "ClinicalTrials.gov Studies Input",
+  "description": "Search and extract clinical studies from the official ClinicalTrials.gov API v2.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "title": "Condition or Disease (Optional)",
+      "type": "string",
+      "description": "Disease or medical condition (e.g., 'diabetes', 'breast cancer', 'alzheimer', 'obesity').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "intervention": {
+      "title": "Drug or Intervention (Optional)",
+      "type": "string",
+      "description": "Specific drug, biologic, or device name (e.g., 'semaglutide', 'pembrolizumab', 'CAR-T').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "sponsor": {
+      "title": "Lead Sponsor / Pharma Company (Optional)",
+      "type": "string",
+      "description": "Sponsor or organization name (e.g., 'Pfizer', 'Eli Lilly', 'Novartis', 'Mayo Clinic').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "searchQuery": {
+      "title": "General Keyword (Optional)",
+      "type": "string",
+      "description": "Broad keyword search across title, summary, and eligibility criteria.",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "location": {
+      "title": "Location Filter (Optional)",
+      "type": "string",
+      "description": "City, state, or country where trials take place (e.g., 'United States', 'California', 'Boston').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "status": {
+      "title": "Recruitment Status",
+      "type": "string",
+      "description": "Filter by overall clinical study recruitment status.",
+      "editor": "select",
+      "default": "RECRUITING",
+      "enum": [
+        "ALL",
+        "RECRUITING",
+        "NOT_YET_RECRUITING",
+        "ACTIVE_NOT_RECRUITING",
+        "COMPLETED",
+        "TERMINATED"
+      ],
+      "enumTitles": [
+        "All Statuses",
+        "Recruiting",
+        "Not Yet Recruiting",
+        "Active, Not Recruiting",
+        "Completed",
+        "Terminated"
+      ]
+    },
+    "maxItems": {
+      "title": "Max Studies to Extract",
+      "type": "integer",
+      "description": "Maximum number of clinical studies to return (default 50, max 5000).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  },
+  "required": []
+}

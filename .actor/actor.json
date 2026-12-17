@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "clinicaltrials-us-studies-mcp",
+  "title": "ClinicalTrials.gov Studies & Pharma Pipeline Intelligence (MCP Ready)",
+  "description": "Extract structured clinical trial records from the official ClinicalTrials.gov REST API v2 (500,000+ studies). Filter by condition, drug/intervention, sponsor, recruitment status, or location. Fast, keyless, zero-proxy, and MCP-ready for pharma, biotech BD, CROs, and AI research agents.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}
